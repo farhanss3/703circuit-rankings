@@ -59,6 +59,11 @@
       "date": "2026-11-27",
       "label": "Nov 27 \u2014 Week 10 final (no games)",
       "file": "history/2026-11-27.json"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "Dec 4 \u2014 Week 10 final (no games)",
+      "file": "history/2026-12-04.json"
     }
   ]
 }
