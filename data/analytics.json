@@ -733,7 +733,7 @@
     ]
   },
   "meta": {
-    "computed": "2026-12-04",
+    "computed": "2026-12-11",
     "games": 352,
     "through": "S4 Week 10 (Nov 19, 2026)",
     "seasons": [
@@ -743,7 +743,7 @@
       "S3",
       "S4"
     ],
-    "playoffsArchived": 46,
+    "playoffsArchived": 62,
     "note": "Recompute every Friday refresh: scrape all completed games (season, week, date, court, time, home/away, scores) from 703circuit.com schedule page, all seasons (playoff games archived in games.json; categories computed on regular-season games only). Also refresh the subs section from per-game sub logs (player profile game logs / game box scores)."
   }
 }
