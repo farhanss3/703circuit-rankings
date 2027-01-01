@@ -79,6 +79,11 @@
       "date": "2026-12-25",
       "label": "Dec 25 \u2014 Championship final (no games)",
       "file": "history/2026-12-25.json"
+    },
+    {
+      "date": "2027-01-01",
+      "label": "Jan 1 \u2014 Championship final (no games)",
+      "file": "history/2027-01-01.json"
     }
   ]
 }
